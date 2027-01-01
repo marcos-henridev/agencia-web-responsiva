@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Neon Agencia</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <nav>
+        
+        <div class="nav-hamburguer">
+          <button class="menu-toggle" id="menu-toggle">☰</button>
+          <ul class="nav-links" id="nav-links">
+            <li><a href="#">Início</a></li>
+            <li><a href="#">Sobre</a></li>
+            <li><a href="#">Serviços</a></li>
+            <li><a href="#">Contato</a></li>
+          </ul>
+        </div>
+        <ul class="menu">
+          <li><a href="">Sobre</a></li>
+          <li><a href="">Soluções</a></li>
+          <li><a href="">Processo</a></li>
+          <li><a href="">Portifolio</a></li>
+          <li><a href="">Contato</a></li>
+        </ul>
+        <button class="btn-orcamento">
+          <img src="icones/whatsapp.png" alt="" />Solicitar Orçamento
+        </button>
+      </nav>
+    </header>
+
+    <main class="container">
+      <div class="space-home">
+        <h1 id="segoeBold">Seu próximo site precisa entregar conversão</h1>
+        <p class="sub-titu">
+          Criamos sites, landing pages e aplicativos que carregam rápido,
+          <br />
+          aparecem no Google e geram leads de verdade. Stack moderna,
+          <br />código limpo, resultado rastreável
+        </p>
+        <button class="btn-portifolio">Ver portifóllio</button>
+        <ul class="maestria">
+          <li>Stack: Next.js + TypeScript</li>
+          <li>Processo em sprints curtos</li>
+          <li>Do briefing ao site no ar</li>
+          <li>Java e JavaScript</li>
+        </ul>
+      </div>
+      <section class="secun-div">
+        <div class="container-cards">
+          <div class="cards"></div>
+          <div class="cards"></div>
+          <div class="cards"></div>
+        </div>
+        <div class="description">
+          <h3>O que você recebe</h3>
+          <ul>
+            <li>Páginas essenciais com copy orientada a conversão</li>
+            <li>SEO técnico configurado desde o primeiro deploy</li>
+            <li>Tag Manager e dataLayer prontos para rastreio</li>
+            <li>Performance como prioridade, não como extras</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="sectionThre">
+        <div id="titleOne">
+          <h5>QUEM SOMOS</h5>
+          <h2>Pessoas reais construindo soluções reais</h2>
+          <p>
+            Mais do que linhas de código, somos um time que acredita no impacto
+            de um trabalho bem feito.
+          </p>
+        </div>
+
+        <div class="divisores">
+          <div id="nova"><div id="picture"></div></div>
+          <div id="areaconversa">
+            <p>
+              A Neo nasceu da vontade de fazer diferente. Reunimos
+              desenvolvimento, produto e estratégia comercial em um time enxuto
+              que entrega com agilidade e qualidade. Cada projeto que entra aqui
+              recebe a mesma dedicação, porque sabemos que por trás de cada site
+              existe um negócio que precisa crescer.
+            </p>
+            <div class="classTwo">
+              <h4>Comprometimento real</h4>
+              <p>
+                Tratamos cada projeto como se fosse nosso. Prazos, qualidade e
+                resultado são inegociáveis.
+              </p>
+            </div>
+            <div class="classTwo">
+              <h4>Transparência total</h4>
+              <p>
+                Você acompanha cada etapa, sem surpresas. Comunicação direta com
+                quem executa.
+              </p>
+            </div>
+            <div class="classTwo">
+              <h4>Evolução contínua</h4>
+              <p>
+                Estudamos, testamos e aplicamos o que há de mais atual no
+                mercado de tecnologia web.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="sectionComments">
+        <div id="comentsTitle">
+          <h5>Depoimentos</h5>
+          <h1>O que dizem sobre trabalhar com a gente</h1>
+        </div>
+        <div id="commnets">
+          <div class="classComent"><p></p></div>
+          <div class="classComent"></div>
+        </div>
+      </section>
+      <section>
+        <div id="form">
+          <div id="containerForm">
+            <p>Proximo passo</p>
+            <h1>Seu projeto não vai sair do papel sozinho</h1>
+            <p id="paragrafyNew">
+              Chama no WhatsApp ou preenche o formulário. Em poucos minutos a
+              gente entende o que você precisa e já começa a montar a proposta
+            </p>
+            <ol>
+              <li>Algumas perguntas rápidas sobre seu negócio e objetivo</li>
+              <li>Diagnóstico inicial — sem compromisso</li>
+              <li>Proposta detalhada com escopo, prazo e investimento</li>
+            </ol>
+            <button id="btn-zap">
+              <img src="icones/whatsapp.png" alt="" />Chamar no Whatsapp
+            </button>
+            <p id="last">Resposta rápida em horário comercial</p>
+          </div>
+
+          <form action="">
+            <h3>Solicitar orçamento</h3>
+            <p>Preencha e a gente entra em contato</p>
+
+            <input type="text" id="nome" name="nome" placeholder="Seu nome" />
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="seu@email.com"
+            />
+            <input
+              type="text"
+              id="endereco"
+              name="endereco"
+              placeholder="(21) 99999-9999"
+            />
+            <input
+              type="tel"
+              id="telefone"
+              name="telefone"
+              placeholder="Telefone"
+            />
+            <textarea
+              name=""
+              id=""
+              placeholder="Conte um pouco sobre o projeto"
+            ></textarea>
+            <button>Enviar solicitação</button>
+          </form>
+        </div>
+      </section>
+      <section></section>
+    </main>
+  </body>
+</html>

@@ -1,7 +1,11 @@
+/* =========================================================
+   BASE
+   ========================================================= */
 * {
   margin: 0;
   padding: 0;
 }
+
 @font-face {
   font-family: "segoe-tv-bold";
   src: url(fonts/segoe-tv-bold.ttf);
@@ -14,14 +18,14 @@
   font-family: "Montserrat";
   src: url(fonts/montserrat-extralight.ttf);
 }
+
 html {
   font-size: 100%;
 }
+
 body {
   display: grid;
   grid-template-rows: 4fr;
-
-  margin: 0;
   min-height: 100vh;
   background-color: #050505;
   background-image:
@@ -32,388 +36,112 @@ body {
     40px 40px,
     40px 40px,
     100% 100%;
-
   color: white;
 }
-header {
-  display: flex;
-  margin: 1rem 6rem 0 6rem;
-  height: 5rem;
-}
-nav {
-  display: flex;
-  margin-top: 0.625rem;
-  width: 100%;
-  justify-content: center;
-}
 
-.menu {
-  display: flex;
-  column-gap: 1rem;
-  justify-content: center;
-  list-style: none;
-  margin-top: 1.25rem;
-  font-family: "Montserrat";
-  width: 100%;
-}
 a {
   text-decoration: none;
   color: #bdbdbd;
 }
-.btn-orcamento {
-  height: 2.5rem;
 
-  margin-top: 1.05rem;
-  font-size: 0.9375rem;
-  width: 15.625rem;
-  border: none;
-  border-radius: 0.625rem;
-  background-color: #25d366;
-  display: inline-flex; /* ESSENCIAL */
-  align-items: center;
-  column-gap: 0.625rem;
-  justify-content: center;
-}
-main {
-  display: grid;
-  grid-template-rows: 1fr;
-  margin: 0 6rem;
-}
-.space-home {
-  display: flex;
-  left: 0;
-  width: 80%;
-  padding: 8rem 0;
-  flex-direction: column;
-}
-#segoeBold {
-  font-family: "segoe-tv-bold";
-  position: relative;
-  font-size: 4.5rem;
-  font-weight: 700;
-  line-height: 1;
-}
-.sub-titu {
-  margin-top: 2rem;
-  font-family: "halvada-medium";
-  font-size: 1.125rem;
-  line-height: 1.5;
-  color: #bdbdbd;
-}
-.btn-portifolio {
-  width: 200px;
-  height: 3.125rem;
-  margin-top: 2rem;
-  border-radius: 0.625rem;
-  backdrop-filter: blur(3px);
-  background-color: rgba(255, 255, 255, 0);
-  border: none;
-  border: 1px solid rgba(255, 255, 255, 0.4);
-  font-family: "Montserrat";
-  box-shadow: 3px 3px 3px rgba(0, 0, 0, 0.089);
-  color: white;
-  font-size: 0.9375rem;
-}
-.btn-portifolio:hover {
-  cursor: pointer;
-}
-img {
-  width: 1.25rem;
-  margin-left: 0.625rem;
-}
-.btn-orcamento:hover {
-  cursor: pointer;
-}
-.maestria {
-  display: flex;
-  column-gap: 1rem;
-  justify-content: start;
-  margin-top: 3rem;
-  font-family: "Montserrat";
-  font-size: 0.75rem;
-  list-style: none;
-  height: 0.4375rem;
-}
-
-.maestria > li::before {
-  content: "\2022";
-  color: green;
-  font-size: 3.125rem;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-.maestria > li {
-  display: flex;
-  column-gap: 0.625rem;
-}
-.secun-div {
-  background-color: #101010;
-  margin-top: 3rem;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding: 3rem;
-  border: 0.0625rem solid rgba(255, 255, 255, 0.4);
-  opacity: 0.8;
-}
-.description {
-  right: 0;
-  line-height: 2.5;
-  font-family: "Montserrat";
-}
-.description > ul {
-  list-style: none;
-}
-.description > ul > li::before {
-  content: "\2022";
-  color: rgba(135, 172, 9);
-  font-size: 3.125rem;
-  display: flex;
-  align-items: center;
-}
-.description > ul > li {
-  display: flex;
-  column-gap: 1rem;
-  height: 40px;
-  align-items: center;
-}
-.description > h3 {
-  color: rgba(135, 172, 9);
-}
-.container-cards {
-  display: flex;
-  column-gap: 1.25rem;
-  margin-left: 0.625rem;
-}
-.cards {
-  height: 9.375rem;
-  width: 9.375rem;
-  border: 1px solid rgba(255, 255, 255, 0.4);
-  border-radius: 0.625rem;
-  background-color: rgba(3, 3, 3, 0.4);
-}
-#titleOne {
-  display: flex;
-  align-items: center;
-  margin-top: 5rem;
-  flex-direction: column;
-}
-#nova {
-  display: flex;
-  justify-content: center;
-  margin-top: 2rem;
-}
-.divisores {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  column-gap: 1.25rem;
-}
-#picture {
-  width: 23.75rem;
-  height: 31.25rem;
-
-  background-color: rgba(3, 3, 3, 0.4);
-  border: 0.0625rem solid rgba(255, 255, 255, 0.4);
-  border-radius: 0.625rem;
-}
-#areaconversa {
-  margin-top: 3.125rem;
-  display: flex;
-  flex-direction: column;
-  justify-content: end;
-  gap: 2.5rem;
-  font-family: "Montserrat";
-  font-size: small;
-}
-.classTwo {
-  background-color: rgba(3, 3, 3, 0.4);
-  border: 0.0625rem solid rgba(255, 255, 255, 0.4);
-  border-radius: 0.625rem;
-  padding: 1.25rem;
-  font-family: "Montserrat";
-  opacity: 0.8;
-}
-.classTwo > h4 {
-  margin-bottom: 0.625rem;
-}
-.classTwo > p {
-  font-size: small;
-}
-#titleOne > h5,
-h2 {
-  font-family: "segoe-tv-bold";
-}
-#titleOne > h2 {
-  font-size: 2.5rem;
-}
-#titleOne > p {
-  font-family: "Montserrat";
-}
-#titleOne > h5 {
-  color: #8cff00;
-}
 ::selection {
   background-color: #8cff00;
   color: #000;
 }
-#comentsTitle {
-  display: flex;
-  flex-direction: column;
+
+/* =========================================================
+   BLOCK: btn
+   ========================================================= */
+.btn {
+  display: inline-flex;
   align-items: center;
+  justify-content: center;
+  border: none;
+  border-radius: 0.625rem;
+  font-size: 0.9375rem;
+  cursor: pointer;
 }
-#sectionComments {
-  padding: 4rem 0;
+
+.btn__icon {
+  width: 1.25rem;
+  margin-left: 0.625rem;
 }
-.classComent {
-  width: 400px;
-  height: 150px;
-  border-radius: 10px;
-  border: 0.0625rem solid rgba(255, 255, 255, 0.4);
-  margin-top: 30px;
-  background-color: rgba(255, 255, 255, 0.062);
-  backdrop-filter: blur(10px);
+
+.btn--orcamento {
+  column-gap: 0.625rem;
+  width: 15.625rem;
+  height: 2.5rem;
+  margin-top: 1.05rem;
+  background-color: #25d366;
 }
-#commnets {
+
+.btn--ghost {
+  width: 200px;
+  height: 3.125rem;
+  margin-top: 2rem;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  background-color: rgba(255, 255, 255, 0);
+  backdrop-filter: blur(3px);
+  box-shadow: 3px 3px 3px rgba(0, 0, 0, 0.089);
+  font-family: "Montserrat";
+  color: white;
+}
+
+.btn--whatsapp {
+  display: flex;
+  gap: 8px;
+  width: 220px;
+  height: 2.9rem;
+  margin-top: 1rem;
+  background-color: #c8fe01;
+}
+
+.btn--submit {
+  display: flex;
+  gap: 8px;
+  width: 100%;
+  height: 3.5rem;
+  margin-top: 1.6rem;
+  background-color: #c8fe01;
+}
+
+.btn--submit::after {
+  content: "➜";
+}
+
+/* =========================================================
+   BLOCK: header
+   ========================================================= */
+.header {
+  display: flex;
+  height: 5rem;
+  margin: 1rem 6rem 0 6rem;
+}
+
+.header__nav {
   display: flex;
   justify-content: center;
-  gap: 80px;
+  width: 100%;
+  margin-top: 0.625rem;
 }
-#comentsTitle > h5,
-h1 {
-  font-family: "Montserrat";
-  line-height: 2;
-}
-#form {
+
+/* =========================================================
+   BLOCK: menu (desktop)
+   ========================================================= */
+.menu {
   display: flex;
-
-  justify-content: space-between;
-  height: 100%;
-  padding-bottom: 8rem;
-}
-#containerForm {
-  display: flex;
-  flex-direction: column;
-  justify-content: flex-start;
-  row-gap: 30px;
-  width: 50%;
-
-  h1 {
-    font-family: "segoe-tv-bold";
-    line-height: 1;
-    font-size: 3rem;
-  }
-  p {
-    font-family: "Montserrat";
-    color: #c8fe01;
-    font-size: 20px;
-  }
-  ol {
-    line-height: 3;
-    margin-left: 19px;
-  }
-  li {
-    font-family: "Montserrat";
-    color: #bdbdbd;
-  }
-  ol li::marker {
-    color: #b6ff00;
-    font-size: 15px;
-    font-weight: bold;
-  }
-  #paragrafyNew {
-    color: #bdbdbd;
-  }
-  #btn-zap {
-    height: 2.9rem;
-    gap: 8px;
-    margin-top: 1rem;
-    font-size: 0.9375rem;
-    width: 220px;
-    border: none;
-    border-radius: 0.625rem;
-    background-color: #c8fe01;
-    display: flex; /* ESSENCIAL */
-    align-items: center;
-    cursor: pointer;
-    display: flex;
-    justify-content: center;
-  }
-  #last {
-    color: #bdbdbd;
-    font-size: 0.625rem;
-    margin-bottom: 20px;
-  }
-}
-form {
-  border: 0.0625rem solid rgba(255, 255, 255, 0.4);
-  display: flex;
-  flex-direction: column;
-  padding: 30px;
-  border-radius: 10px;
-  width: 35%;
-  right: 0;
-  font-family: "Montserrat";
-  background-color: #131413;
-  height: 31.25rem;
-  input {
-    margin-bottom: 10px;
-    background-color: rgba(255, 255, 255, 0);
-    backdrop-filter: blur(2px);
-    border: none;
-    padding: 20px;
-    border-radius: 10px;
-    background-color: #0d0d0c;
-    backdrop-filter: blur(10px);
-    color: #bdbdbd;
-  }
-
-  p {
-    margin: 10px 0;
-  }
-  h3 {
-    font-size: bold;
-  }
-  textarea {
-    height: 100px;
-    background-color: #0d0d0c;
-    backdrop-filter: blur(10px);
-    border-radius: 10px;
-    padding: 20px;
-    border: none;
-    font-family: "Montserrat";
-    resize: none;
-    color: #bdbdbd;
-  }
-  button {
-    height: 3.5rem;
-    gap: 8px;
-    margin-top: 1.6rem;
-    font-size: 0.9375rem;
-    width: 100%;
-    border: none;
-    border-radius: 0.625rem;
-    background-color: #c8fe01;
-    display: flex; /* ESSENCIAL */
-    align-items: center;
-    cursor: pointer;
-
-    justify-content: center;
-  }
-  button::after {
-    content: "➜";
-  }
-}
-
-.nav-links a {
-  color: white;
-  text-decoration: none;
-}
-.nav-links {
+  column-gap: 1rem;
+  justify-content: center;
+  width: 100%;
+  margin-top: 1.25rem;
   list-style: none;
-  display: none;
+  font-family: "Montserrat";
 }
-.menu-toggle {
+
+/* =========================================================
+   BLOCK: nav-mobile (hambúrguer)
+   ========================================================= */
+.nav-mobile__toggle {
   display: none;
   background: none;
   border: none;
@@ -422,34 +150,580 @@ form {
   cursor: pointer;
 }
 
+.nav-mobile__list {
+  display: none;
+  list-style: none;
+}
+
+.nav-mobile__link {
+  color: white;
+}
+
+/* =========================================================
+   BLOCK: main
+   ========================================================= */
+.main {
+  display: grid;
+  grid-template-rows: 1fr;
+  margin: 0 6rem;
+}
+
+/* =========================================================
+   BLOCK: hero
+   ========================================================= */
+.hero {
+  display: flex;
+  flex-direction: column;
+  width: 80%;
+  padding: 8rem 0;
+}
+
+.hero__title {
+  position: relative;
+  font-family: "segoe-tv-bold";
+  font-size: 4.5rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.hero__subtitle {
+  margin-top: 2rem;
+  font-family: "halvada-medium";
+  font-size: 1.125rem;
+  line-height: 1.5;
+  color: #bdbdbd;
+}
+
+.hero__features {
+  display: flex;
+  column-gap: 1rem;
+  justify-content: start;
+  height: 0.4375rem;
+  margin-top: 3rem;
+  list-style: none;
+  font-family: "Montserrat";
+  font-size: 0.75rem;
+}
+
+.hero__feature {
+  display: flex;
+  column-gap: 0.625rem;
+}
+
+.hero__feature::before {
+  content: "\2022";
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: green;
+  font-size: 3.125rem;
+}
+
+/* =========================================================
+   BLOCK: deliverables
+   ========================================================= */
+.deliverables {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 3rem;
+  padding: 3rem;
+  border: 0.0625rem solid rgba(255, 255, 255, 0.4);
+  background-color: #101010;
+  opacity: 0.8;
+}
+
+.deliverables__cards {
+  display: flex;
+  column-gap: 1.25rem;
+  margin-left: 0.625rem;
+}
+
+.deliverables__card {
+  width: 9.375rem;
+  height: 9.375rem;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  border-radius: 0.625rem;
+  background-color: rgba(3, 3, 3, 0.4);
+}
+
+.deliverables__content {
+  line-height: 2.5;
+  font-family: "Montserrat";
+}
+
+.deliverables__title {
+  color: rgb(135, 172, 9);
+}
+
+.deliverables__list {
+  list-style: none;
+}
+
+.deliverables__item {
+  display: flex;
+  column-gap: 1rem;
+  align-items: center;
+  height: 40px;
+}
+
+.deliverables__item::before {
+  content: "\2022";
+  display: flex;
+  align-items: center;
+  color: rgb(135, 172, 9);
+  font-size: 3.125rem;
+}
+
+/* =========================================================
+   BLOCK: about
+   ========================================================= */
+.about__header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 5rem;
+}
+
+.about__tag {
+  font-family: "segoe-tv-bold";
+  color: #8cff00;
+}
+
+.about__title {
+  font-family: "segoe-tv-bold";
+  font-size: 2.5rem;
+}
+
+.about__text {
+  font-family: "Montserrat";
+}
+
+.about__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 1.25rem;
+}
+
+.about__media {
+  display: flex;
+  justify-content: center;
+  margin-top: 2rem;
+}
+
+.about__picture {
+  width: 23.75rem;
+  height: 31.25rem;
+  border: 0.0625rem solid rgba(255, 255, 255, 0.4);
+  border-radius: 0.625rem;
+  background-color: rgba(3, 3, 3, 0.4);
+}
+
+.about__content {
+  display: flex;
+  flex-direction: column;
+  justify-content: end;
+  gap: 2.5rem;
+  margin-top: 3.125rem;
+  font-family: "Montserrat";
+  font-size: small;
+}
+
+/* =========================================================
+   BLOCK: value-card
+   ========================================================= */
+.value-card {
+  padding: 1.25rem;
+  border: 0.0625rem solid rgba(255, 255, 255, 0.4);
+  border-radius: 0.625rem;
+  background-color: rgba(3, 3, 3, 0.4);
+  font-family: "Montserrat";
+  opacity: 0.8;
+}
+
+.value-card__title {
+  margin-bottom: 0.625rem;
+}
+
+.value-card__text {
+  font-size: small;
+}
+
+/* =========================================================
+   BLOCK: testimonials
+   ========================================================= */
+.testimonials {
+  padding: 4rem 0;
+}
+
+.testimonials__header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.testimonials__tag,
+.testimonials__title {
+  font-family: "Montserrat";
+  line-height: 2;
+}
+
+.testimonials__list {
+  display: flex;
+  justify-content: center;
+  gap: 80px;
+}
+
+.testimonials__card {
+  width: 400px;
+  height: 150px;
+  margin-top: 30px;
+  border: 0.0625rem solid rgba(255, 255, 255, 0.4);
+  border-radius: 10px;
+  background-color: rgba(255, 255, 255, 0.062);
+  backdrop-filter: blur(10px);
+}
+
+/* =========================================================
+   BLOCK: contact
+   ========================================================= */
+.contact {
+  display: flex;
+  justify-content: space-between;
+  height: 100%;
+  padding-bottom: 8rem;
+}
+
+.contact__info {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  row-gap: 30px;
+  width: 50%;
+}
+
+.contact__eyebrow {
+  font-family: "Montserrat";
+  font-size: 20px;
+  color: #c8fe01;
+}
+
+.contact__title {
+  font-family: "segoe-tv-bold";
+  font-size: 3rem;
+  line-height: 1;
+}
+
+.contact__text {
+  font-family: "Montserrat";
+  font-size: 20px;
+  color: #bdbdbd;
+}
+
+.contact__steps {
+  margin-left: 19px;
+  line-height: 3;
+}
+
+.contact__step {
+  font-family: "Montserrat";
+  color: #bdbdbd;
+}
+
+.contact__step::marker {
+  color: #b6ff00;
+  font-size: 15px;
+  font-weight: bold;
+}
+
+.contact__note {
+  margin-bottom: 20px;
+  font-family: "Montserrat";
+  font-size: 0.625rem;
+  color: #bdbdbd;
+}
+
+/* =========================================================
+   BLOCK: contact-form
+   ========================================================= */
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  width: 35%;
+  height: 31.25rem;
+  padding: 30px;
+  border: 0.0625rem solid rgba(255, 255, 255, 0.4);
+  border-radius: 10px;
+  background-color: #131413;
+  font-family: "Montserrat";
+}
+
+.contact-form__text {
+  margin: 10px 0;
+}
+
+.contact-form__input,
+.contact-form__textarea {
+  padding: 20px;
+  border: none;
+  border-radius: 10px;
+  background-color: #0d0d0c;
+  backdrop-filter: blur(10px);
+  color: #bdbdbd;
+}
+
+.contact-form__input {
+  margin-bottom: 10px;
+}
+
+.contact-form__textarea {
+  height: 100px;
+  font-family: "Montserrat";
+  resize: none;
+}
+
+/* =========================================================
+   RESPONSIVO
+   ========================================================= */
 @media (max-width: 1000px) {
-  .menu-toggle {
-    display: block;
+  .header__nav {
+    justify-content: flex-start;
+    width: 85%;
   }
 
   .menu {
     display: none;
   }
-  nav {
-    width: 85%;
 
-    display: flex;
-    justify-content: flex-start;
+  .nav-mobile__toggle {
+    display: block;
   }
-  .btn-orcamento {
+
+  .nav-mobile__list {
+    top: 40px;
+    right: 0;
+    padding: 15px;
+    background: #333;
+    color: aliceblue;
+  }
+
+  .nav-mobile:hover .nav-mobile__list {
+    display: block;
+  }
+
+  .btn--orcamento {
     position: absolute;
     top: 0;
     right: 0;
   }
-  .nav-links {
-    right: 0;
-    top: 40px;
-    background: #333;
-    padding: 15px;
-    color: aliceblue;
+}
+
+/* =========================================================
+   RESPONSIVO — MOBILE (até 480px)
+   ========================================================= */
+@media (max-width: 480px) {
+  /* header */
+  .header {
+    position: relative;
+    height: 4rem;
+    margin: 1rem 1rem 0 1rem;
   }
 
-  .menu-toggle:hover .nav-links {
-    display: block;
+  .header__nav {
+    width: 100%;
+  }
+
+  .btn--orcamento {
+    top: 0.5rem;
+    right: 0;
+    width: auto;
+    height: 2.25rem;
+    margin-top: 0;
+    padding: 0 0.75rem;
+    font-size: 0.75rem;
+  }
+
+  .btn--orcamento .btn__icon {
+    margin-left: 0;
+  }
+
+  /* menu hambúrguer como dropdown */
+  .nav-mobile {
+    position: relative;
+  }
+
+  .nav-mobile__list {
+    position: absolute;
+    top: 40px;
+    left: 0;
+    right: auto;
+    z-index: 10;
+    min-width: 10rem;
+    border-radius: 0.625rem;
+  }
+
+  .nav-mobile__item {
+    padding: 0.5rem 0;
+  }
+
+  /* main */
+  .main {
+    margin: 0 1rem;
+  }
+
+  /* hero */
+  .hero {
+    width: 100%;
+    padding: 3rem 0;
+  }
+
+  .hero__title {
+    font-size: 2.25rem;
+  }
+
+  .hero__subtitle {
+    margin-top: 1.25rem;
+    font-size: 1rem;
+  }
+
+  .hero__subtitle br {
+    display: none;
+  }
+
+  .btn--ghost {
+    width: 100%;
+  }
+
+  .hero__features {
+    flex-direction: column;
+    height: auto;
+    margin-top: 2rem;
+  }
+
+  .hero__feature {
+    align-items: center;
+    height: 1.75rem;
+  }
+
+  /* deliverables */
+  .deliverables {
+    flex-direction: column;
+    row-gap: 2rem;
+    padding: 1.5rem;
+  }
+
+  .deliverables__cards {
+    column-gap: 0.625rem;
+    width: 100%;
+    margin-left: 0;
+  }
+
+  .deliverables__card {
+    flex: 1;
+    width: auto;
+    height: 6rem;
+  }
+
+  .deliverables__content {
+    line-height: 1.6;
+  }
+
+  .deliverables__item {
+    height: auto;
+    padding: 0.25rem 0;
+  }
+
+  /* about */
+  .about__header {
+    margin-top: 3rem;
+    text-align: center;
+  }
+
+  .about__title {
+    font-size: 1.75rem;
+  }
+
+  .about__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about__picture {
+    box-sizing: border-box;
+    width: 100%;
+    height: 20rem;
+  }
+
+  .about__content {
+    gap: 1.5rem;
+    margin-top: 2rem;
+  }
+
+  /* testimonials */
+  .testimonials {
+    padding: 3rem 0;
+  }
+
+  .testimonials__header {
+    text-align: center;
+  }
+
+  .testimonials__title {
+    font-size: 1.5rem;
+    line-height: 1.4;
+  }
+
+  .testimonials__list {
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .testimonials__card {
+    box-sizing: border-box;
+    width: 100%;
+  }
+
+  /* contact */
+  .contact {
+    flex-direction: column;
+    row-gap: 2.5rem;
+    padding-bottom: 4rem;
+  }
+
+  .contact__info {
+    width: 100%;
+    row-gap: 20px;
+  }
+
+  .contact__title {
+    font-size: 2rem;
+  }
+
+  .contact__eyebrow,
+  .contact__text {
+    font-size: 1rem;
+  }
+
+  .contact__steps {
+    line-height: 1.8;
+  }
+
+  .contact__step {
+    margin-bottom: 0.5rem;
+  }
+
+  .btn--whatsapp {
+    width: 100%;
+  }
+
+  .contact-form {
+    box-sizing: border-box;
+    width: 100%;
+    height: auto;
+    padding: 20px;
+  }
+
+  .contact-form__input,
+  .contact-form__textarea {
+    padding: 15px;
   }
 }
